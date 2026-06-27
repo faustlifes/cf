@@ -12,7 +12,8 @@ const aboutReducer = (state = stateInitial, action) => {
     case 'SHOW_SKILLS': {
       return { ...state, skillsShow: true }
     }
-    case 'FETCH_ABOUT_SUCCESS': {
+    case 'FETCH_ABOUT_SUCCESS':
+    case 'UPDATE_ABOUT_SUCCESS': {
       return { ...state, aboutData: action.payload }
     }
     default: {

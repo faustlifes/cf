@@ -185,3 +185,23 @@
   font-weight: 600;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
+
+/* About editor */
+.about-skill-row {
+  border: 1px solid #333;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.about-skill-row-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.about-color-input {
+  height: 40px;
+  padding: 2px;
+}
